@@ -32,6 +32,6 @@ app.get(/.*/, (req, res) => {
     // --- REVERT TO USING path.resolve for res.sendFile ---
     res.sendFile(path.resolve(__dirname, 'dist', 'index.html'));
 })
-app.listen(3000, () => {
+app.listen(process.env.PORT || 3000, () => {
     console.log("listening at port 3000")
 })

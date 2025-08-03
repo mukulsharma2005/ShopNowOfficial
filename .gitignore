@@ -1,0 +1,4 @@
+ShopNow/.env
+ShopNow/node_modules/
+node_modules/
+.env
